@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fff9e8",
+              "tertiary-fixed": "#bdefbe",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#ebdcff",
+              "surface-container-high": "#eee8d5",
+              "secondary-fixed-dim": "#d3bcfc",
+              "on-primary": "#ffffff",
+              "tertiary": "#3c6842",
+              "primary": "#a43c12",
+              "inverse-primary": "#ffb59c",
+              "surface-container": "#f4eedb",
+              "surface-container-low": "#f9f3e1",
+              "on-primary-container": "#822800",
+              "background": "#fff9e8",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#503d73",
+              "surface-tint": "#a43c12",
+              "outline-variant": "#d4c5a1",
+              "primary-fixed": "#ffdbcf",
+              "primary-container": "#ffdbcf",
+              "surface-variant": "#e8e2d0",
+              "on-surface-variant": "#50462a",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed-variant": "#503d73",
+              "on-primary-fixed-variant": "#822800",
+              "on-tertiary-fixed": "#002109",
+              "tertiary-container": "#bdefbe",
+              "on-surface": "#1e1c11",
+              "on-tertiary-container": "#24502c",
+              "on-secondary-fixed": "#230f45",
+              "surface-dim": "#dfdac8",
+              "on-error-container": "#93000a",
+              "secondary": "#68548d",
+              "outline": "#827656",
+              "inverse-on-surface": "#f6f1de",
+              "primary-fixed-dim": "#ffb59c",
+              "surface": "#fff9e8",
+              "on-primary-fixed": "#380c00",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#ebdcff",
+              "on-tertiary-fixed-variant": "#24502c",
+              "on-background": "#1e1c11",
+              "surface-container-highest": "#e8e2d0",
+              "tertiary-fixed-dim": "#a2d3a4",
+              "inverse-surface": "#333124"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .lemon-pulse {
+            animation: pulse-breathing 3s ease-in-out infinite;
+        }
+        @keyframes pulse-breathing {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+        .bouncy-hover:hover {
+            transform: scale(1.05) rotate(1deg);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface min-h-screen">
+<!-- SideNavBar (Execution from JSON) -->
+<nav class="hidden md:flex flex-col w-72 h-screen p-6 fixed left-0 top-0 bg-[#f9f3e1] dark:bg-slate-800/50 rounded-r-[3rem] shadow-[40px_0_40px_rgba(30,28,17,0.06)] z-50">
+<div class="flex items-center gap-3 mb-10 px-4">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-on-primary font-black text-xl">C</div>
+<div>
+<h1 class="text-xl font-black text-[#a43c12] leading-none">Confusion</h1>
+<p class="text-[0.6875rem] uppercase tracking-wider font-label font-bold text-on-surface-variant">Career Mentorship</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 flex-grow">
+<!-- Nav Items -->
+<a class="text-[#1e1c11] dark:text-slate-400 px-6 py-3 font-label text-sm font-bold uppercase tracking-wider hover:bg-[#fff9e8] dark:hover:bg-slate-700 rounded-full transition-all flex items-center gap-4" href="dashboard.html">
+<span class="material-symbols-outlined">dashboard</span> Dashboard
+            </a>
+<a class="bg-white dark:bg-slate-700 text-[#a43c12] rounded-full px-6 py-3 shadow-sm font-label text-sm font-bold uppercase tracking-wider flex items-center gap-4" href="dashboard.html">
+<span class="material-symbols-outlined">assignment_turned_in</span> Tasks
+            </a>
+<a class="text-[#1e1c11] dark:text-slate-400 px-6 py-3 font-label text-sm font-bold uppercase tracking-wider hover:bg-[#fff9e8] dark:hover:bg-slate-700 rounded-full transition-all flex items-center gap-4" href="tasks.html">
+<span class="material-symbols-outlined">leaderboard</span> Progress
+            </a>
+<a class="text-[#1e1c11] dark:text-slate-400 px-6 py-3 font-label text-sm font-bold uppercase tracking-wider hover:bg-[#fff9e8] dark:hover:bg-slate-700 rounded-full transition-all flex items-center gap-4" href="progress.html">
+<span class="material-symbols-outlined">face_5</span> Lemonie AI
+            </a>
+</div>
+<div class="mt-auto p-4 bg-primary-container rounded-xl flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<img alt="3D Lemonie Mascot" class="w-10 h-10 lemon-pulse" data-alt="Cute 3D stylized lemon character with big eyes and a friendly smile, floating with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiejjwjmN-QfXFqpplOKSlEmBo6QIhaJvDa-SdDPceZoKzO_212HP-O4IeY4-G8Y-MRpdpEUtuX-D48AXWulOUokIy6dK5AQNiersGOE2FzOlU_GdsxTEc2t9OnavQ6sZSKaBHll5dVYRlAOR1pkgSUxZS9XMGdzLOiuvJfIAMTpQNiuYDE6wokSPRsIV6KYMGN__BWQSWV7PuhLXvOjxxbqP_yrhpExaAeaC4BmP7HUJ0UbApAKu357nt5TlbQDPEKMK2YwdM9yM"/>
+<span class="font-bold text-on-primary-container">Ask Lemonie</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="md:ml-72 p-8 md:p-12">
+<!-- Header Section -->
+<header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="font-headline text-[3.5rem] font-extrabold text-on-surface leading-tight tracking-tight">Today's Tasks</h2>
+<p class="text-lg text-on-surface-variant max-w-lg mt-2">You have <span class="font-bold text-primary">4 pending</span> missions to skyrocket your career today!</p>
+</div>
+<!-- Mentor Pulse Message Component -->
+<div class="relative flex items-start gap-4">
+<!-- Speech Bubble (Tone Coding: Yellow for Gentle Nudge) -->
+<div class="bg-surface-container-lowest p-6 rounded-xl rounded-tr-none shadow-lg border-2 border-primary-fixed relative max-w-xs">
+<p class="text-sm font-medium italic text-on-surface">"Hey! You're doing great, but don't forget to polish that portfolio. Want some help with it?"</p>
+<!-- Tail -->
+<div class="absolute -right-2 top-0 w-4 h-4 bg-surface-container-lowest rotate-45 border-t-2 border-r-2 border-primary-fixed"></div>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 bg-tertiary-container rounded-full flex items-center justify-center shadow-lg lemon-pulse relative">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">face_5</span>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 bg-tertiary rounded-full border-4 border-background"></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Tasks Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Task Card 1 (Completed with Celebration) -->
+<div class="group relative bg-tertiary-container/30 p-8 rounded-xl border-2 border-transparent hover:border-tertiary transition-all duration-300 flex flex-col gap-6">
+<!-- Starburst Decoration -->
+<div class="absolute -top-4 -right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md rotate-12 transition-transform group-hover:scale-125">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center shadow-sm -rotate-3 group-hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-3xl text-tertiary">laptop_mac</span>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2">Update GitHub Profile</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Add your latest project and polish the README for the 'Solar Dashboard' app.</p>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="bg-tertiary text-on-tertiary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Done!</span>
+<span class="text-xs font-bold text-tertiary font-label uppercase">Mission Clear</span>
+</div>
+</div>
+<!-- Task Card 2 (In Progress) -->
+<div class="group bg-secondary-container p-8 rounded-xl border-2 border-transparent hover:border-secondary transition-all duration-300 flex flex-col gap-6 bouncy-hover">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center shadow-sm rotate-3 group-hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-3xl text-secondary">edit_note</span>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 text-on-secondary-container">Resume Refactor</h3>
+<p class="text-sm text-on-secondary-container opacity-80 leading-relaxed">Focus on impact-driven bullet points for your Lead Designer role.</p>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full text-sm font-bold shadow-md hover:shadow-lg transition-shadow">Focus Now</button>
+<span class="text-xs font-bold text-secondary font-label uppercase">15 mins left</span>
+</div>
+</div>
+<!-- Task Card 3 (Action Required) -->
+<div class="group bg-primary-container p-8 rounded-xl border-2 border-transparent hover:border-primary transition-all duration-300 flex flex-col gap-6 relative overflow-hidden">
+<div class="absolute -bottom-6 -right-6 opacity-10">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">priority_high</span>
+</div>
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center shadow-sm -rotate-6 group-hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary">groups</span>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 text-on-primary-container">Mock Interview</h3>
+<p class="text-sm text-on-primary-container opacity-80 leading-relaxed">Schedule a session with Lemonie to practice behavioral questions.</p>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary-fixed-dim overflow-hidden">
+<img alt="Mentor" data-alt="Small friendly lemon character avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgqcmPrpHLRLLFUWSGAxuYgfStkNQwjFEY1qq_yDypFEE4pJ7yM9fQrZtHz8UTAv_XiLxNoMOhIO-0ZGNKijhREcErl5TdKeAK7nXzPHHzosGYJ3IXK2UhwVETcUpXIuI4RCSZvzEZMuBRJcN8qnQuXgYQ2x2PiPqw20KlsR4nirBORDPZh_rh5z10EBqjFd7odPGsflcfNLd6u7NYe1UCSwgGNP0W746u4DJw4Nb3QqJaGDB7G4dbNJKy1sRQKkFAhqJXfrK08Dc"/>
+</div>
+</div>
+<span class="text-xs font-black text-primary font-label uppercase underline decoration-2 underline-offset-4">Due Tonight</span>
+</div>
+</div>
+<!-- Asymmetric Large Card for Mentorship Session -->
+<div class="md:col-span-2 glass-card p-10 rounded-xl flex flex-col md:flex-row items-center gap-10 shadow-sm">
+<div class="flex-1 space-y-4">
+<div class="inline-flex items-center gap-2 bg-tertiary-fixed px-4 py-1 rounded-full">
+<span class="w-2 h-2 bg-tertiary rounded-full animate-ping"></span>
+<span class="text-xs font-bold text-on-tertiary-fixed-variant uppercase">Mentorship Pulse</span>
+</div>
+<h3 class="font-headline text-3xl font-extrabold text-on-surface">Weekly Career Review</h3>
+<p class="text-on-surface-variant leading-relaxed">Lemonie has analyzed your recent task completion rates and job market trends. Ready to see your updated roadmap?</p>
+<div class="pt-4 flex gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-fixed-dim text-on-primary px-8 py-3 rounded-full font-bold shadow-lg hover:scale-105 transition-transform flex items-center gap-2">
+                            Review Insights <span class="material-symbols-outlined">trending_up</span>
+</button>
+<button class="bg-surface-container-highest text-on-surface-variant px-8 py-3 rounded-full font-bold hover:bg-surface-container-high transition-colors">
+                            Dismiss
+                        </button>
+</div>
+</div>
+<div class="w-full md:w-64 h-64 bg-surface-container rounded-lg relative flex items-center justify-center overflow-hidden">
+<img alt="Statistics Graphic" class="w-40 h-40 drop-shadow-2xl hover:rotate-3 transition-transform" data-alt="Abstract colorful bar chart with soft rounded edges and a glowing 3D aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAM0RF8mYeh_IMS_TcE3B67ZNkpRkFw6F7juXYIeRPYes0EcKnPRA056U1o_lSlSOl2NYvHiYVq5XyXOUZgkMepHNK_3pXSEx1e3ldExWFez5Ljxlj4tsLFDh3ihSwEzFoNPqgIjaF7WQX9cUF2MP8VwePkqmaiV6n-8XT0PXT70xqYcoR6PcPHrmWHssOaNBPHQmZ6LG9j-avH0m3eeqL4GYoJ7i1vGiFURj85VCUQkXX5Donvr-0mYl1zuUlg4kHY_Ob-jNB_vw"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md p-3 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<!-- Small Utility Card -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-center items-center text-center gap-4">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-4xl text-outline-variant">add</span>
+</div>
+<h4 class="font-headline font-bold text-on-surface-variant">Custom Task</h4>
+<p class="text-xs text-on-surface-variant/60">Want to track something specific? Add it here!</p>
+</div>
+</div>
+</main>
+<!-- Footer Execution from JSON -->
+<footer class="md:ml-72 flex flex-col items-center justify-center py-10 px-6 gap-4 bg-[#f9f3e1] dark:bg-slate-800 rounded-t-[3rem] mt-12">
+<div class="text-lg font-black text-[#a43c12]">Confusion AI</div>
+<div class="flex gap-8">
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="#">Privacy</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="#">Terms</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="#">Support</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="#">Contact</a>
+</div>
+<div class="text-[#a43c12] font-bold font-['Plus_Jakarta_Sans'] text-sm tracking-wide">© 2024 Confusion AI</div>
+</footer>
+<!-- Floating Action Button for Tasks View -->
+<button class="fixed bottom-8 right-8 w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center bouncy-hover z-[60]">
+<span class="material-symbols-outlined text-3xl">add_task</span>
+</button>
+<script src="app.js"></script>
+</body></html>

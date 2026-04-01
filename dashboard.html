@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confusion Dashboard - Career Mentorship</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fff9e8",
+              "tertiary-fixed": "#bdefbe",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#ebdcff",
+              "surface-container-high": "#eee8d5",
+              "secondary-fixed-dim": "#d3bcfc",
+              "on-primary": "#ffffff",
+              "tertiary": "#3c6842",
+              "primary": "#a43c12",
+              "inverse-primary": "#ffb59c",
+              "surface-container": "#f4eedb",
+              "surface-container-low": "#f9f3e1",
+              "on-primary-container": "#822800",
+              "background": "#fff9e8",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#503d73",
+              "surface-tint": "#a43c12",
+              "outline-variant": "#d4c5a1",
+              "primary-fixed": "#ffdbcf",
+              "primary-container": "#ffdbcf",
+              "surface-variant": "#e8e2d0",
+              "on-surface-variant": "#50462a",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed-variant": "#503d73",
+              "on-primary-fixed-variant": "#822800",
+              "on-tertiary-fixed": "#002109",
+              "tertiary-container": "#bdefbe",
+              "on-surface": "#1e1c11",
+              "on-tertiary-container": "#24502c",
+              "on-secondary-fixed": "#230f45",
+              "surface-dim": "#dfdac8",
+              "on-error-container": "#93000a",
+              "secondary": "#68548d",
+              "outline": "#827656",
+              "inverse-on-surface": "#f6f1de",
+              "primary-fixed-dim": "#ffb59c",
+              "surface": "#fff9e8",
+              "on-primary-fixed": "#380c00",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#ebdcff",
+              "on-tertiary-fixed-variant": "#24502c",
+              "on-background": "#1e1c11",
+              "surface-container-highest": "#e8e2d0",
+              "tertiary-fixed-dim": "#a2d3a4",
+              "inverse-surface": "#333124"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .spring-bouncy:active {
+        transform: scale(0.95);
+        transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+      .pulse-soft {
+        animation: pulse-grow 3s infinite ease-in-out;
+      }
+      @keyframes pulse-grow {
+        0%, 100% { transform: scale(1); opacity: 0.8; }
+        50% { transform: scale(1.05); opacity: 1; }
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed-variant">
+<!-- Sidebar Navigation Shell -->
+<aside class="hidden md:flex flex-col w-72 h-screen p-6 fixed left-0 top-0 bg-surface-container-low rounded-r-xl shadow-[40px_0_40px_rgba(30,28,17,0.06)] z-50">
+<div class="flex items-center gap-4 mb-12 px-2">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center pulse-soft">
+<span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">face_5</span>
+</div>
+<div>
+<h1 class="text-xl font-black text-primary leading-tight font-headline">Confusion</h1>
+<p class="text-[0.6875rem] uppercase tracking-wider font-label font-bold text-on-surface-variant">Career Mentorship</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 flex-grow">
+<!-- Active Tab: Dashboard -->
+<a class="bg-surface-container-lowest text-primary rounded-full px-6 py-3 shadow-sm flex items-center gap-3 font-label font-bold uppercase tracking-wider text-sm transition-all hover:scale-105" href="dashboard.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                Dashboard
+            </a>
+<a class="text-on-surface px-6 py-3 rounded-full hover:bg-surface-bright transition-all flex items-center gap-3 font-label font-bold uppercase tracking-wider text-sm opacity-70" href="dashboard.html">
+<span class="material-symbols-outlined">assignment_turned_in</span>
+                Tasks
+            </a>
+<a class="text-on-surface px-6 py-3 rounded-full hover:bg-surface-bright transition-all flex items-center gap-3 font-label font-bold uppercase tracking-wider text-sm opacity-70" href="tasks.html">
+<span class="material-symbols-outlined">leaderboard</span>
+                Progress
+            </a>
+<a class="text-on-surface px-6 py-3 rounded-full hover:bg-surface-bright transition-all flex items-center gap-3 font-label font-bold uppercase tracking-wider text-sm opacity-70" href="progress.html">
+<span class="material-symbols-outlined">face_5</span>
+                Lemonie AI
+            </a>
+</nav>
+<button class="mt-auto bg-gradient-to-br from-primary to-primary-fixed-dim text-white rounded-full py-4 px-6 font-headline font-bold flex items-center justify-center gap-2 hover:scale-105 hover:rotate-1 transition-transform duration-200 shadow-lg active:scale-95">
+<span class="material-symbols-outlined">chat_bubble</span>
+            Ask Lemonie
+        </button>
+</aside>
+<!-- Main Content Stage -->
+<main class="md:ml-72 min-h-screen p-6 md:p-12 lg:p-16">
+<!-- Header Section -->
+<header class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+<div>
+<h2 class="text-[3.5rem] font-black font-headline tracking-tighter text-on-surface leading-[1.1]">
+                    Hey Gauri, <br/>you're on a roll! 🔥
+                </h2>
+<p class="text-lg text-on-surface-variant font-medium mt-2">You've completed 85% of your mentorship goals this week.</p>
+</div>
+<!-- Streak Counter -->
+<div class="bg-primary-container p-6 rounded-xl flex items-center gap-4 shadow-sm border-b-4 border-primary/10 transition-transform hover:-rotate-2">
+<div class="text-5xl">🔥</div>
+<div>
+<div class="text-3xl font-black font-headline text-on-primary-container">7 Day Streak</div>
+<div class="text-sm font-bold font-label uppercase tracking-widest text-on-primary-container/70">Keep it up, superstar!</div>
+</div>
+</div>
+</header>
+<!-- Bento Grid Content -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Progress Ring Card -->
+<div class="lg:col-span-1 bg-surface-container-lowest rounded-xl p-8 shadow-[0_10px_40px_rgba(30,28,17,0.04)] flex flex-col items-center text-center relative overflow-hidden">
+<div class="absolute -top-4 -right-4 w-24 h-24 bg-tertiary-fixed opacity-20 rounded-full blur-3xl"></div>
+<h3 class="font-headline font-bold text-xl mb-6 self-start">Weekly Goal</h3>
+<div class="relative w-48 h-48 flex items-center justify-center">
+<!-- SVG Donut Chart -->
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-width="24"></circle>
+<circle class="text-primary" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-dasharray="502" stroke-dashoffset="75" stroke-linecap="round" stroke-width="24"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-4xl font-black font-headline text-on-surface">85%</span>
+<span class="text-[0.6875rem] font-bold uppercase tracking-widest text-on-surface-variant">Done</span>
+</div>
+</div>
+<div class="mt-8 grid grid-cols-2 gap-4 w-full">
+<div class="bg-secondary-container p-4 rounded-lg">
+<div class="text-2xl font-bold font-headline text-on-secondary-container">12</div>
+<div class="text-xs font-bold uppercase text-on-secondary-container/60">Tasks Done</div>
+</div>
+<div class="bg-tertiary-container p-4 rounded-lg">
+<div class="text-2xl font-bold font-headline text-on-tertiary-container">2</div>
+<div class="text-xs font-bold uppercase text-on-tertiary-container/60">Left</div>
+</div>
+</div>
+</div>
+<!-- Task List Card -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-xl p-8 shadow-[0_10px_40px_rgba(30,28,17,0.04)] relative">
+<div class="flex justify-between items-center mb-8">
+<h3 class="font-headline font-bold text-xl">Today's Missions</h3>
+<button class="text-primary font-bold text-sm hover:underline">View All</button>
+</div>
+<div class="space-y-4">
+<!-- Task Item 1 -->
+<div class="group flex items-center p-5 bg-surface-container-low rounded-lg transition-all hover:scale-[1.01] hover:bg-white hover:shadow-md cursor-pointer">
+<div class="w-8 h-8 rounded-full border-4 border-primary-fixed-dim bg-white mr-4 flex items-center justify-center transition-all group-hover:border-primary">
+<span class="material-symbols-outlined text-primary scale-0 transition-transform group-hover:scale-100" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline font-bold text-on-surface">Update Portfolio Case Study</h4>
+<p class="text-sm text-on-surface-variant font-medium">Focus on the UX Research phase.</p>
+</div>
+<div class="hidden md:block bg-secondary-container px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest text-on-secondary-container">Career</div>
+</div>
+<!-- Task Item 2 -->
+<div class="group flex items-center p-5 bg-surface-container-low rounded-lg transition-all hover:scale-[1.01] hover:bg-white hover:shadow-md cursor-pointer">
+<div class="w-8 h-8 rounded-full border-4 border-primary-fixed-dim bg-white mr-4 flex items-center justify-center transition-all group-hover:border-primary">
+<span class="material-symbols-outlined text-primary scale-0 transition-transform group-hover:scale-100" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline font-bold text-on-surface">Practice Mock Interview</h4>
+<p class="text-sm text-on-surface-variant font-medium">Session with Lemonie AI at 2:00 PM.</p>
+</div>
+<div class="hidden md:block bg-tertiary-container px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest text-on-tertiary-container">Growth</div>
+</div>
+<!-- Task Item 3 (Completed) -->
+<div class="group flex items-center p-5 bg-surface-variant/30 rounded-lg opacity-60">
+<div class="w-8 h-8 rounded-full bg-primary mr-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline font-bold text-on-surface line-through">Review Resume Keywords</h4>
+<p class="text-sm text-on-surface-variant font-medium">Done this morning!</p>
+</div>
+</div>
+</div>
+<!-- Mascot Interaction -->
+<div class="absolute -right-12 -bottom-8 w-48 h-48 md:w-56 md:h-56 z-10 pointer-events-none transition-transform hover:scale-110">
+<img alt="Lemon Mascot" class="w-full h-full object-contain drop-shadow-2xl rotate-12" data-alt="A cute stylized 3D lemon character with a friendly face, wearing tiny professional glasses, floating in a cloud-like atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqY_iwYiJn89hhWxWBpmZv_WX_Am9AAHnHfKZCchdcecNx83qlT4F4mIuTzeg1WxgR_IIlymsxTzgilal0DaCUhyvcXs1PydJPqUNX95Vuf3HSVm_MIL-uoeNDiaZyhl6X4gUOxWezC6G8_EV3c1XhoIwyEAS77GPNgoBi1_eBR6oGHnVX4ng3CpW7FXJdpFhMn8gTWuES3pV44A4URxaKUM-R3muHXVq8NdV_ziGY_iVdxjzwiKm9HobnSIr1NIj0_fw3i1Yz3ic"/>
+<div class="absolute -top-4 -left-12 bg-white p-4 rounded-xl shadow-lg border border-surface-container-high max-w-[120px] transform -rotate-12 animate-bounce">
+<p class="text-xs font-bold text-primary italic leading-tight">"You're crushing it today, Gauri!"</p>
+<div class="absolute -bottom-2 right-4 w-4 h-4 bg-white rotate-45 border-r border-b border-surface-container-high"></div>
+</div>
+</div>
+</div>
+<!-- Insights / Bento Card 3 -->
+<div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-gradient-to-r from-secondary-container to-secondary-fixed-dim rounded-xl p-8 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-9xl">psychology</span>
+</div>
+<div class="relative z-10">
+<h4 class="text-2xl font-black font-headline text-on-secondary-container mb-2">Mentorship Insight</h4>
+<p class="text-on-secondary-container/80 max-w-md font-medium text-lg leading-relaxed">
+                            "Networking isn't about reaching out when you need something. It's about building bridges before you have a river to cross."
+                        </p>
+<button class="mt-6 flex items-center gap-2 font-bold text-sm text-on-secondary-container hover:translate-x-2 transition-transform">
+                            Read more on Lemonie's Blog <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="bg-tertiary-container/30 rounded-xl p-8 flex flex-col justify-center border-4 border-dashed border-tertiary-container">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-white rounded-lg flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-tertiary text-4xl">rocket_launch</span>
+</div>
+<div>
+<h4 class="text-xl font-black font-headline text-on-tertiary-container">Next Milestone</h4>
+<p class="text-on-tertiary-container/70 font-bold uppercase text-[0.6875rem] tracking-widest mt-1">Senior UX Designer Track</p>
+</div>
+</div>
+<div class="mt-6 h-3 w-full bg-white rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-2/3 rounded-full"></div>
+</div>
+<p class="mt-4 text-sm font-medium text-on-tertiary-container/80">Only 4 more projects until your next badge!</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Mobile Navigation Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-surface-container p-4 flex justify-around items-center z-50 rounded-t-xl shadow-2xl">
+<a class="flex flex-col items-center gap-1 text-primary" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Dash</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface opacity-50" href="tasks.html">
+<span class="material-symbols-outlined">assignment_turned_in</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Tasks</span>
+</a>
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center -mt-10 shadow-xl border-4 border-surface ring-4 ring-primary/20">
+<span class="material-symbols-outlined text-white text-3xl">add</span>
+</div>
+<a class="flex flex-col items-center gap-1 text-on-surface opacity-50" href="index.html">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Stats</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface opacity-50" href="index.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Me</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="md:ml-72 flex flex-col items-center justify-center py-12 px-6 gap-6 bg-surface-container-low rounded-t-xl mt-12">
+<div class="flex items-center gap-2">
+<span class="text-xl font-black text-primary font-headline">Confusion AI</span>
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span>
+<span class="text-sm font-bold font-label text-on-surface opacity-60">© 2024</span>
+</div>
+<div class="flex gap-8">
+<a class="text-sm font-bold font-label text-on-surface-variant hover:text-primary transition-colors" href="index.html">Privacy</a>
+<a class="text-sm font-bold font-label text-on-surface-variant hover:text-primary transition-colors" href="index.html">Terms</a>
+<a class="text-sm font-bold font-label text-on-surface-variant hover:text-primary transition-colors" href="index.html">Support</a>
+<a class="text-sm font-bold font-label text-on-surface-variant hover:text-primary transition-colors" href="index.html">Contact</a>
+</div>
+</footer>
+<script src="app.js"></script>
+</body></html>

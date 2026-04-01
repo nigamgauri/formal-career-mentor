@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confusion - Progress Journey</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fff9e8",
+              "tertiary-fixed": "#bdefbe",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#ebdcff",
+              "surface-container-high": "#eee8d5",
+              "secondary-fixed-dim": "#d3bcfc",
+              "on-primary": "#ffffff",
+              "tertiary": "#3c6842",
+              "primary": "#a43c12",
+              "inverse-primary": "#ffb59c",
+              "surface-container": "#f4eedb",
+              "surface-container-low": "#f9f3e1",
+              "on-primary-container": "#822800",
+              "background": "#fff9e8",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#503d73",
+              "surface-tint": "#a43c12",
+              "outline-variant": "#d4c5a1",
+              "primary-fixed": "#ffdbcf",
+              "primary-container": "#ffdbcf",
+              "surface-variant": "#e8e2d0",
+              "on-surface-variant": "#50462a",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed-variant": "#503d73",
+              "on-primary-fixed-variant": "#822800",
+              "on-tertiary-fixed": "#002109",
+              "tertiary-container": "#bdefbe",
+              "on-surface": "#1e1c11",
+              "on-tertiary-container": "#24502c",
+              "on-secondary-fixed": "#230f45",
+              "surface-dim": "#dfdac8",
+              "on-error-container": "#93000a",
+              "secondary": "#68548d",
+              "outline": "#827656",
+              "inverse-on-surface": "#f6f1de",
+              "primary-fixed-dim": "#ffb59c",
+              "surface": "#fff9e8",
+              "on-primary-fixed": "#380c00",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#ebdcff",
+              "on-tertiary-fixed-variant": "#24502c",
+              "on-background": "#1e1c11",
+              "surface-container-highest": "#e8e2d0",
+              "tertiary-fixed-dim": "#a2d3a4",
+              "inverse-surface": "#333124"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .journey-line {
+            background-image: radial-gradient(#d4c5a1 2px, transparent 2px);
+            background-size: 24px 24px;
+        }
+        .bouncy-hover:hover {
+            transform: scale(1.05) rotate(1deg);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-background selection:bg-primary-fixed selection:text-on-primary-container">
+<!-- Sidebar Navigation Shell -->
+<nav class="flex flex-col w-72 h-screen p-6 fixed left-0 top-0 bg-[#f9f3e1] dark:bg-slate-800/50 rounded-r-[3rem] shadow-[40px_0_40px_rgba(30,28,17,0.06)] z-50">
+<div class="flex items-center gap-4 mb-10 px-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="3D Lemonie Mascot showing a pulse state" class="w-10 h-10 object-contain rotate-3" data-alt="Cute 3D stylized lemon mascot with a friendly smiling face, soft clay-like texture, bright yellow with mint green leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL2KAPw7uzGT5jf_5ArxRzNiUQoMywm7w7_Vd2Aqmzt_kFVAcuKZmPmV9rPQnvX5kdP8614cihUrQzGNwGLh8MGYMCSIhfK9aZrr1u32vp4ld9x0mkMPic_AJxR3EbeP_Ihtmwb8wUnB28nABA5559OLy2qLkhiJj6Ts_5oiEQ8qI5jOECm1cgUTbufkzFLD2-F7k1NxU2niz0vtq6UO6ysAdGomJPZ8jFV1XThL8Di_duTJykD4dmViOKc44yjvNSJRVaPDjz9hc"/>
+</div>
+<div>
+<h1 class="text-xl font-black text-[#a43c12] leading-none">Confusion</h1>
+<p class="text-[0.6875rem] font-label font-bold uppercase tracking-wider opacity-60">Career Mentorship</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 flex-grow">
+<a class="text-[#1e1c11] dark:text-slate-400 px-6 py-3 font-label text-sm font-bold uppercase tracking-wider hover:bg-[#fff9e8] dark:hover:bg-slate-700 rounded-full transition-all group flex items-center gap-3" href="dashboard.html">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">dashboard</span>
+                Dashboard
+            </a>
+<a class="text-[#1e1c11] dark:text-slate-400 px-6 py-3 font-label text-sm font-bold uppercase tracking-wider hover:bg-[#fff9e8] dark:hover:bg-slate-700 rounded-full transition-all group flex items-center gap-3" href="tasks.html">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">assignment_turned_in</span>
+                Tasks
+            </a>
+<a class="bg-white dark:bg-slate-700 text-[#a43c12] rounded-full px-6 py-3 shadow-sm font-label text-sm font-bold uppercase tracking-wider flex items-center gap-3" href="progress.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+                Progress
+            </a>
+<a class="text-[#1e1c11] dark:text-slate-400 px-6 py-3 font-label text-sm font-bold uppercase tracking-wider hover:bg-[#fff9e8] dark:hover:bg-slate-700 rounded-full transition-all group flex items-center gap-3" href="onboarding.html">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">face_5</span>
+                Lemonie AI
+            </a>
+</div>
+<div class="mt-auto">
+<button class="w-full bg-gradient-to-br from-primary to-primary-fixed-dim text-white rounded-full py-4 font-label font-bold uppercase tracking-widest shadow-lg bouncy-hover transition-transform flex items-center justify-center gap-2">
+                Ask Lemonie
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="ml-72 p-12 min-h-screen">
+<!-- Header Section -->
+<header class="max-w-6xl mx-auto mb-16 flex justify-between items-end">
+<div>
+<h2 class="text-[3.5rem] font-headline font-extrabold text-on-surface tracking-tight leading-tight">Your Career <span class="text-primary italic">Bloom</span></h2>
+<p class="text-lg text-on-surface-variant max-w-md mt-2">Every step forward is a new leaf in your professional journey. Keep growing!</p>
+</div>
+<div class="flex gap-4">
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 bg-tertiary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<div>
+<p class="text-xs font-label uppercase font-bold tracking-wider opacity-60">Daily Streak</p>
+<p class="text-xl font-headline font-black text-on-surface">12 Days</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Stats Bento Grid -->
+<section class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-6 mb-16">
+<!-- Confidence Score -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-8 relative overflow-hidden flex flex-col justify-between shadow-sm border border-outline-variant/10">
+<div class="z-10">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-[10px] font-label font-black uppercase tracking-widest mb-4 inline-block">Vitality</span>
+<h3 class="text-3xl font-headline font-extrabold text-on-surface mt-2">Confidence Score: 85%</h3>
+<p class="text-on-surface-variant mt-2 text-sm">You're feeling more secure in your decision-making this week.</p>
+</div>
+<div class="mt-8 bg-surface-container p-2 rounded-full h-4 w-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-[85%]"></div>
+</div>
+<div class="absolute -top-4 -right-4 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[120px]">psychology</span>
+</div>
+</div>
+<!-- Skills Gained -->
+<div class="bg-secondary-container rounded-xl p-8 relative overflow-hidden flex flex-col justify-center items-center text-center shadow-sm">
+<p class="text-[0.6875rem] font-label font-bold uppercase tracking-wider text-on-secondary-container opacity-70 mb-2">Capabilities</p>
+<p class="text-5xl font-headline font-black text-on-secondary-container">12</p>
+<p class="text-sm font-bold text-on-secondary-container/80 mt-1">Skills Mastered</p>
+<div class="absolute -bottom-4 -left-4">
+<span class="material-symbols-outlined text-6xl text-on-secondary-container/10">rocket_launch</span>
+</div>
+</div>
+<!-- Mentorship Minutes -->
+<div class="bg-tertiary-container rounded-xl p-8 relative overflow-hidden flex flex-col justify-center items-center text-center shadow-sm">
+<p class="text-[0.6875rem] font-label font-bold uppercase tracking-wider text-on-tertiary-container opacity-70 mb-2">Advisory</p>
+<p class="text-5xl font-headline font-black text-on-tertiary-container">340</p>
+<p class="text-sm font-bold text-on-tertiary-container/80 mt-1">Mins with Lemonie</p>
+<div class="absolute -bottom-4 -right-4">
+<span class="material-symbols-outlined text-6xl text-on-tertiary-container/10">forum</span>
+</div>
+</div>
+</section>
+<!-- Journey Map Section -->
+<section class="max-w-6xl mx-auto mb-20">
+<div class="bg-surface-container-low rounded-xl p-12 relative overflow-hidden">
+<div class="absolute inset-0 journey-line opacity-20 pointer-events-none"></div>
+<h3 class="text-2xl font-headline font-extrabold text-on-surface mb-12 text-center">Your Adventure Map</h3>
+<!-- The Cute Road -->
+<div class="relative py-20 px-8">
+<!-- Road Path (Visual SVG) -->
+<svg class="absolute top-1/2 left-0 w-full h-24 -translate-y-1/2 overflow-visible z-0" preserveaspectratio="none" viewbox="0 0 1000 100">
+<path d="M0,50 C150,50 150,20 300,20 C450,20 450,80 600,80 C750,80 750,50 1000,50" fill="transparent" stroke="#d4c5a1" stroke-dasharray="16" stroke-width="8"></path>
+</svg>
+<!-- Journey Points -->
+<div class="relative z-10 flex justify-between items-center w-full">
+<!-- Stop 1 -->
+<div class="flex flex-col items-center -translate-y-10">
+<div class="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center bouncy-hover transition-all cursor-pointer border-4 border-tertiary-container">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">flag</span>
+</div>
+<p class="mt-4 font-label font-black text-xs uppercase tracking-widest text-on-surface">The Spark</p>
+<span class="text-[10px] text-on-surface-variant font-bold">COMPLETED</span>
+</div>
+<!-- Stop 2 -->
+<div class="flex flex-col items-center translate-y-6">
+<div class="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center bouncy-hover transition-all cursor-pointer border-4 border-tertiary-container">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">landscape</span>
+</div>
+<p class="mt-4 font-label font-black text-xs uppercase tracking-widest text-on-surface">Discovery Phase</p>
+<span class="text-[10px] text-on-surface-variant font-bold">COMPLETED</span>
+</div>
+<!-- Stop 3 (Current) -->
+<div class="flex flex-col items-center -translate-y-6 scale-125">
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/10 rounded-full animate-ping"></div>
+<div class="w-16 h-16 bg-primary rounded-full shadow-xl flex items-center justify-center bouncy-hover transition-all cursor-pointer border-4 border-white">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">directions_run</span>
+</div>
+</div>
+<p class="mt-6 font-label font-black text-xs uppercase tracking-widest text-primary">Skill Sprint</p>
+<span class="text-[10px] bg-primary text-white px-2 py-0.5 rounded-full font-black mt-1">CURRENT</span>
+</div>
+<!-- Stop 4 -->
+<div class="flex flex-col items-center translate-y-10 opacity-50 grayscale">
+<div class="w-16 h-16 bg-white rounded-full shadow-sm flex items-center justify-center cursor-not-allowed border-4 border-outline-variant">
+<span class="material-symbols-outlined text-outline">verified</span>
+</div>
+<p class="mt-4 font-label font-black text-xs uppercase tracking-widest text-on-surface">Certification</p>
+<span class="text-[10px] text-on-surface-variant font-bold">LOCKED</span>
+</div>
+<!-- Stop 5 -->
+<div class="flex flex-col items-center -translate-y-4 opacity-50 grayscale">
+<div class="w-16 h-16 bg-white rounded-full shadow-sm flex items-center justify-center cursor-not-allowed border-4 border-outline-variant">
+<span class="material-symbols-outlined text-outline">rocket_launch</span>
+</div>
+<p class="mt-4 font-label font-black text-xs uppercase tracking-widest text-on-surface">Career Launch</p>
+<span class="text-[10px] text-on-surface-variant font-bold">LOCKED</span>
+</div>
+</div>
+</div>
+<!-- AI Insight Tooltip Overlapping Container -->
+<div class="absolute top-6 right-6 bg-surface-container-lowest/70 backdrop-blur-xl p-4 rounded-xl shadow-lg border border-white/50 max-w-[200px] rotate-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-sm">auto_awesome</span>
+<p class="text-[10px] font-label font-black uppercase tracking-tighter text-primary">Lemonie's Tip</p>
+</div>
+<p class="text-xs font-medium leading-relaxed">"You're 62% through this stage! Try the 'Network Pitch' task today."</p>
+</div>
+</div>
+</section>
+<!-- Achievements Section -->
+<section class="max-w-6xl mx-auto">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-2xl font-headline font-extrabold text-on-surface">Unlocked Achievements</h3>
+<button class="text-primary font-label font-bold text-sm uppercase tracking-widest hover:underline transition-all">View All Badges</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+<!-- Badge 1 -->
+<div class="flex flex-col items-center">
+<div class="w-32 h-32 rounded-full bg-white shadow-[0_10px_30px_rgba(30,28,17,0.06)] flex items-center justify-center relative group p-4 border border-outline-variant/10">
+<div class="absolute inset-0 bg-secondary-container/20 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></div>
+<img alt="3D Gold Star Badge" class="w-20 h-20 z-10 group-hover:rotate-12 transition-transform" data-alt="High-quality 3D render of a golden five-pointed star with soft edges and a metallic sheen, glowing softly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlic0RDTphySB2hoLrUqFK-BCQbcUixFL6-qvTpEhWYsdRrgz5jtseZGHavjy4DtA6YnhgJFeY9J-15Zl6rbeoNYb6ILdzifmJPJc9nvywL_t-iXViLPWmfUdn_ad-eopFaAuTxCsakC4yLd_OXzqiHXDGbamAdL8rCBkZ3ATcIAtMmdoeRHyJnVeipo7BxHyxEja3x-zCI1WkEcP-07VL3kkrFosY_ew6o22_k9GQ4C9w3ng0pCXqFeYW773JEPi0Qdq5iqP67U0"/>
+</div>
+<p class="mt-4 font-label font-bold text-xs uppercase text-on-surface text-center">Early Bloomer</p>
+</div>
+<!-- Badge 2 -->
+<div class="flex flex-col items-center">
+<div class="w-32 h-32 rounded-full bg-white shadow-[0_10px_30px_rgba(30,28,17,0.06)] flex items-center justify-center relative group p-4 border border-outline-variant/10">
+<div class="absolute inset-0 bg-tertiary-container/20 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></div>
+<img alt="3D Seedling Badge" class="w-20 h-20 z-10 group-hover:-rotate-12 transition-transform" data-alt="3D stylized green seedling with two leaves sprouting from small mound of brown soil, bright and friendly colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSe0lAhrsA_0yTCcpqsO0ZXNQd4pQxrLZjf8Ixe5mV39niOsk3mICN22AkGp8bsswdKFB1EuAHcgWZMk1fm_WSL_fHch38rKTCFfq1W4lvCBsM9cN25o8tIaaMfF-1ToDv3e3vAk_46JmakK0dapfHyRWhnp-3MR9GnU3UEr9YUyzHG4Se1O0TFKyxPd6-jN5yMOx07MYFI3B6sRahY0cxiOppSt0Osq9KpF-7856TbZ8WpcGkyq-W62Twwh0INSnn-SERQdy9Uvs"/>
+</div>
+<p class="mt-4 font-label font-bold text-xs uppercase text-on-surface text-center">First Steps</p>
+</div>
+<!-- Badge 3 -->
+<div class="flex flex-col items-center">
+<div class="w-32 h-32 rounded-full bg-white shadow-[0_10px_30px_rgba(30,28,17,0.06)] flex items-center justify-center relative group p-4 border border-outline-variant/10">
+<div class="absolute inset-0 bg-primary-container/20 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></div>
+<img alt="3D Heart Badge" class="w-20 h-20 z-10 group-hover:scale-110 transition-transform" data-alt="Vibrant 3D glossy red heart icon with soft shadows and high-end toy-like finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP_rFxNRbPMoCsEoMAeOsLQRJ4DvMZMew4zkWS-u5X8D_cNAN5clU-LBCuPSxBKPsw3hYdKWbfPgDvVa0oja7tfU5BYTVvz1jQbBy7beQbjtd03PVSqUPkHFTPMXU11qF0BrS8KSMbxuVPr8unsbxvaM02WKUmu7-L4YkeHEsWgmKWoJj9xufV2C0qTuWN41Sss7urxlcRepgprkxfLsCvrq3OuGJRVmuhHmJ_JMEeulQ8DbBBfNZfB1o0yazozmQdQeq6z--ia_E"/>
+</div>
+<p class="mt-4 font-label font-bold text-xs uppercase text-on-surface text-center">Passion Seeker</p>
+</div>
+<!-- Badge 4 -->
+<div class="flex flex-col items-center">
+<div class="w-32 h-32 rounded-full bg-white shadow-[0_10px_30px_rgba(30,28,17,0.06)] flex items-center justify-center relative group p-4 border border-outline-variant/10">
+<div class="absolute inset-0 bg-secondary-container/20 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></div>
+<img alt="3D Books Badge" class="w-20 h-20 z-10 group-hover:rotate-6 transition-transform" data-alt="Stack of three colorful 3D books with soft rounded corners and high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxieYwLhVO4G4qnYj-CRYxTbk0NLhaYd7Vs-uYHaucNXsmPGY5CUOpZKovLrNIODF62KtmUtUvMtg7f03UFij7amqfeKDRBWC__qWbz_kONtOxJQfRbL7KaMz7XZO2aNbPgg7ZKvbaw35fI1JWQYlsqXcvBffMonUFbGv2LfcUK12mk4vjOwe7ar5zrjlpB9sFdXuTxNSe08Bp5G4kYllEDxCbUYzsejvG-sUliPNG4w5U7GTfXBl4t5jDQPOrlbbXj1XZ6z6h2Zg"/>
+</div>
+<p class="mt-4 font-label font-bold text-xs uppercase text-on-surface text-center">Knowledge Hub</p>
+</div>
+<!-- Locked Badge -->
+<div class="flex flex-col items-center opacity-40">
+<div class="w-32 h-32 rounded-full bg-surface-container-high flex items-center justify-center p-4 border-2 border-dashed border-outline-variant">
+<span class="material-symbols-outlined text-5xl text-outline-variant">lock</span>
+</div>
+<p class="mt-4 font-label font-bold text-xs uppercase text-on-surface-variant text-center">Coming Soon</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="ml-72 bg-[#f9f3e1] dark:bg-slate-800 rounded-t-[3rem] w-auto mt-12 flex flex-col items-center justify-center py-10 px-6 gap-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-lg font-black text-[#a43c12]">Confusion AI</span>
+</div>
+<div class="flex gap-8">
+<a class="text-[#1e1c11] dark:text-slate-400 opacity-60 font-label text-sm tracking-wide hover:text-[#a43c12] hover:underline transition-colors" href="#">Privacy</a>
+<a class="text-[#1e1c11] dark:text-slate-400 opacity-60 font-label text-sm tracking-wide hover:text-[#a43c12] hover:underline transition-colors" href="#">Terms</a>
+<a class="text-[#1e1c11] dark:text-slate-400 opacity-60 font-label text-sm tracking-wide hover:text-[#a43c12] hover:underline transition-colors" href="#">Support</a>
+<a class="text-[#1e1c11] dark:text-slate-400 opacity-60 font-label text-sm tracking-wide hover:text-[#a43c12] hover:underline transition-colors" href="#">Contact</a>
+</div>
+<p class="text-[0.6875rem] font-label font-bold uppercase tracking-widest text-[#1e1c11] opacity-30 mt-4">© 2024 Confusion AI</p>
+</footer>
+<script src="app.js"></script>
+</body></html>

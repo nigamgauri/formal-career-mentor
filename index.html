@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confusion - Your Career BFF</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fff9e8",
+              "tertiary-fixed": "#bdefbe",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#ebdcff",
+              "surface-container-high": "#eee8d5",
+              "secondary-fixed-dim": "#d3bcfc",
+              "on-primary": "#ffffff",
+              "tertiary": "#3c6842",
+              "primary": "#a43c12",
+              "inverse-primary": "#ffb59c",
+              "surface-container": "#f4eedb",
+              "surface-container-low": "#f9f3e1",
+              "on-primary-container": "#822800",
+              "background": "#fff9e8",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#503d73",
+              "surface-tint": "#a43c12",
+              "outline-variant": "#d4c5a1",
+              "primary-fixed": "#ffdbcf",
+              "primary-container": "#ffdbcf",
+              "surface-variant": "#e8e2d0",
+              "on-surface-variant": "#50462a",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed-variant": "#503d73",
+              "on-primary-fixed-variant": "#822800",
+              "on-tertiary-fixed": "#002109",
+              "tertiary-container": "#bdefbe",
+              "on-surface": "#1e1c11",
+              "on-tertiary-container": "#24502c",
+              "on-secondary-fixed": "#230f45",
+              "surface-dim": "#dfdac8",
+              "on-error-container": "#93000a",
+              "secondary": "#68548d",
+              "outline": "#827656",
+              "inverse-on-surface": "#f6f1de",
+              "primary-fixed-dim": "#ffb59c",
+              "surface": "#fff9e8",
+              "on-primary-fixed": "#380c00",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#ebdcff",
+              "on-tertiary-fixed-variant": "#24502c",
+              "on-background": "#1e1c11",
+              "surface-container-highest": "#e8e2d0",
+              "tertiary-fixed-dim": "#a2d3a4",
+              "inverse-surface": "#333124"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .bouncy-hover:hover {
+        transform: scale(1.05) rotate(1deg);
+      }
+      .pulse-indicator {
+        animation: pulse 2s infinite ease-in-out;
+      }
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.8; }
+        50% { transform: scale(1.03); opacity: 1; }
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed-variant overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="w-full py-4 no-border bg-[#f9f3e1] dark:bg-slate-800 sticky top-0 z-50">
+<div class="flex justify-between items-center px-12 max-w-[1440px] mx-auto">
+<div class="text-2xl font-black tracking-tight text-[#a43c12] dark:text-[#ffb59c]">Confusion</div>
+<div class="hidden md:flex gap-10">
+<a class="font-['Plus_Jakarta_Sans'] text-base font-semibold leading-relaxed text-[#a43c12] dark:text-[#ffb59c] border-b-4 border-[#a43c12] pb-1 hover:scale-105 hover:rotate-1 transition-transform duration-200" href="dashboard.html">Dashboard</a>
+<a class="font-['Plus_Jakarta_Sans'] text-base font-semibold leading-relaxed text-[#1e1c11] dark:text-slate-300 opacity-70 hover:scale-105 hover:rotate-1 transition-transform duration-200" href="tasks.html">Tasks</a>
+<a class="font-['Plus_Jakarta_Sans'] text-base font-semibold leading-relaxed text-[#1e1c11] dark:text-slate-300 opacity-70 hover:scale-105 hover:rotate-1 transition-transform duration-200" href="progress.html">Progress</a>
+<a class="font-['Plus_Jakarta_Sans'] text-base font-semibold leading-relaxed text-[#1e1c11] dark:text-slate-300 opacity-70 hover:scale-105 hover:rotate-1 transition-transform duration-200" href="onboarding.html">About</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-fixed-dim text-on-primary px-8 py-3 rounded-full font-bold bouncy-hover transition-all shadow-lg">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="relative">
+<!-- Floating Decorative Elements -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden select-none">
+<span class="material-symbols-outlined absolute top-20 left-[10%] text-primary-fixed opacity-30 text-6xl rotate-12">star</span>
+<span class="material-symbols-outlined absolute top-60 right-[15%] text-secondary-fixed opacity-40 text-8xl -rotate-12" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<span class="material-symbols-outlined absolute bottom-40 left-[5%] text-tertiary-fixed opacity-30 text-7xl rotate-45">colors_spark</span>
+<span class="material-symbols-outlined absolute top-[40%] left-[20%] text-primary-fixed opacity-20 text-4xl">favorite</span>
+</div>
+<!-- Hero Section -->
+<section class="max-w-[1440px] mx-auto px-6 py-20 text-center relative z-10">
+<div class="mb-6 inline-flex items-center gap-2 bg-surface-container-lowest px-6 py-2 rounded-full shadow-sm border border-outline-variant/10">
+<div class="w-3 h-3 bg-tertiary rounded-full pulse-indicator"></div>
+<span class="font-label text-[0.6875rem] uppercase tracking-wider font-bold">Lemonie is Online</span>
+</div>
+<h1 class="font-headline text-5xl md:text-[5rem] font-extrabold text-on-surface tracking-tight leading-[1.1] mb-8">
+                Your Career BFF <br/> is <span class="text-primary italic">Here 🍋</span>
+</h1>
+<p class="max-w-2xl mx-auto text-on-surface-variant text-lg md:text-xl leading-relaxed mb-12">
+                Stop being confused about your future. Meet Lemonie, the world's softest 3D AI mentor who turns career dread into your next big adventure.
+            </p>
+<div class="relative group inline-block mb-20">
+<div class="absolute -inset-4 bg-primary-fixed-dim/20 rounded-full blur-3xl group-hover:bg-primary-fixed-dim/40 transition-colors"></div>
+<img alt="3D Lemonie Character" class="w-64 h-64 md:w-80 md:h-80 object-contain relative z-10 hover:scale-105 rotate-3 transition-transform duration-500" data-alt="A cute 3D yellow lemon mascot character with a friendly face and a leaf on top, isolated on a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtd1wcibgYrOkS8R3jNRh68WiDTEcNOUSOSXdPP5FvVD899wVdDDr6AAROcUTiQdCxOrJ9qlb6rP2TsPabhDWjw83-OfnJXS3eHx2uDQLcGGRUK54nX6bIgLK46vR7IHs7ab6Qv-8qPj9sqxjgSmWp6v7N2LwlXL98PjbC56p6U634MGHAjTwgOwRp7D9BHm6Pq3A0r89tL-YqJBsj5LcKdMJ6XuBfnLqJdmkYJ_XVV8ThvU-OQfofkhwJrm8u2mHhDENK8FMPXP8"/>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="group relative px-12 py-6 bg-gradient-to-br from-primary to-primary-fixed-dim text-white rounded-full font-headline text-2xl font-black shadow-xl bouncy-hover transition-all active:scale-95">
+                    Let's Go →
+                </button>
+<div class="flex -space-x-3">
+<img class="w-12 h-12 rounded-full border-4 border-surface ring-2 ring-primary-fixed/20" data-alt="Portrait of a young professional woman smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2mABKq8VuU38KTqQxecs0NDTE-26i2mkniXIa60NpcPskAnNen9yXdNoIOq6lDXbVw0E5u48CJxPa9Nz6Xlyohe9KIfVA90zoeFz6nguTkI7qxYXC7FaUYSnBAcHjYn2aEYUi2DIDgInriHwiFjIM9dtsOPNyHDzqZPCOvgVEfZ5D3vpgWpyCOfAb8EoUo-Xae4nLAHnagDZiwNqx587jvXgPmg_DsGnwGJ9JCCP5wLKuenuc6OxrYYWjtg2zacHbl34y-6HdQwg"/>
+<img class="w-12 h-12 rounded-full border-4 border-surface ring-2 ring-primary-fixed/20" data-alt="Portrait of a friendly young man with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-JyiZDlZoSDm6kzU43Pp9wkrQh23JC218QXUvZOqSv5hhHVgGe9CkcBXipulg0EIiHeY73qvvqevDTWlJjsckM7ug6ZJGyXjX8zlp_gd6VR4kfckD3pcicfm70eFkMH1B2BE5Yrgv66iZ5IA8_WmgLpFVxrwLsVl95XaqBLNo7Chi80OPJcbATdkZtnmc-KjGOXSoiRqQLaqN9yOro4GvwZErbHAaa9xj15jw0dtDBRnlhb6CCNzmvDoES-Lw5Ipj_67Gc5jeD14"/>
+<img class="w-12 h-12 rounded-full border-4 border-surface ring-2 ring-primary-fixed/20" data-alt="Portrait of a diverse business woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBmD6nLSL5K9bf8RmhDn2Yr7HVzzsnxsetipJtoArYtPVcNWIsSIyhAofBd8ZPbfw1j_rxCGvup6wCL5WEcXUbXWziiG8AbQot0hGJhfmza6atCoART3KzI0XA46Tsf61-6zlKzVa6Sfus55QnMsFJ6T1EbCoO0Tr_929faPmOXzKJzD_qHEJW3-10ooIrVFGsGMWqYolfs5LPWKLKXTWbnUERCe2xqekUaD3jBq9BZBHstNlVyT0i5WgVcZhg6Zplv4p9idoKVtU"/>
+<div class="w-12 h-12 rounded-full border-4 border-surface bg-surface-container-highest flex items-center justify-center text-xs font-bold text-on-surface-variant">+2k</div>
+</div>
+</div>
+</section>
+<!-- Feature Cards: Bento Style -->
+<section class="max-w-[1200px] mx-auto px-6 py-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Mint Card -->
+<div class="bg-tertiary-container/30 p-10 rounded-xl relative overflow-hidden flex flex-col items-start group hover:shadow-2xl transition-all duration-500">
+<div class="absolute -top-4 -right-4 w-24 h-24 bg-white/20 blur-2xl group-hover:bg-tertiary-fixed/40 transition-colors"></div>
+<span class="material-symbols-outlined text-tertiary text-5xl mb-6 group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">insights</span>
+<h3 class="font-headline text-2xl font-extrabold text-on-tertiary-container mb-4">Growth Pulse</h3>
+<p class="text-on-tertiary-container/80 leading-relaxed font-medium">Real-time tracking of your career momentum. Lemonie measures your vibe, not just your CV.</p>
+<div class="mt-8 flex items-center justify-center w-full">
+<img class="w-32 h-32 rounded-lg object-cover rotate-6 group-hover:rotate-0 transition-transform" data-alt="Abstract 3D green sphere with soft glowing pulse waves on mint background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCONKB8N2qOEPplYMMUh1NdN4L6OiVpvUXytfMGYMFnjXFIRpbEVJFaA7RMyLZRjuDdsCDtMOrWZblB5n2ZzPt-6FUpnCXoDk4UBK3EixtD-93Ysy9PhOZcjq-LmHBLUU3lGCW-WU0jHx0tKCgja0lI-XlNts7mmJ0z3_1cAm6Fa8nUa6IB1YmdjG5rnb8IiBA6o_VmbDMILlAxT16WgbKKrCR4ui-2zyPSXh9Kep4MztPDqg1d5rPRxa3C1WkkzbW_2oWozR16Huw"/>
+</div>
+</div>
+<!-- Purple Card -->
+<div class="bg-secondary-container p-10 rounded-xl relative overflow-hidden flex flex-col items-start group hover:shadow-2xl transition-all duration-500">
+<div class="absolute top-2 -right-2 transform translate-x-4 -translate-y-4">
+<span class="material-symbols-outlined text-on-secondary-container/10 text-[10rem]">auto_awesome</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6 group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<h3 class="font-headline text-2xl font-extrabold text-on-secondary-container mb-4">Deep Mentorship</h3>
+<p class="text-on-secondary-container/80 leading-relaxed font-medium">Chat with an AI that remembers your dreams and actually knows how to get you there.</p>
+<div class="mt-8 flex items-center justify-center w-full">
+<img class="w-32 h-32 rounded-lg object-cover -rotate-6 group-hover:rotate-0 transition-transform" data-alt="3D floating purple crystal ball representing futuristic intelligence and vision" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPXytSTNrRgZSYA9-0BbV6vNcqb1-asNKF_jIBC7kmyd8W5R-fDTvzf3gtSch-GlP8nh3-a918aEh7eWkakolf91WihAsFBi1QewjZE4igeVm6ztVLuD-8EL5WQF5xRVISttjpMa9Z4yRiXRi_YEYlpP98oKyoOYFI9WgPMi9Z-KbVTEHDQ8iJqoNSij1xtFFHrT2HfDMi571ntiRcRT4hcrzxPX_37C21tP0LlpNFaqtKOUvUZHDsml37rBkE7gSUMivT4Y5j1TU"/>
+</div>
+</div>
+<!-- Yellow Card -->
+<div class="bg-primary-container p-10 rounded-xl relative overflow-hidden flex flex-col items-start group hover:shadow-2xl transition-all duration-500">
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-white/40 blur-3xl"></div>
+<span class="material-symbols-outlined text-primary text-5xl mb-6 group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<h3 class="font-headline text-2xl font-extrabold text-on-primary-container mb-4">Skill Sprints</h3>
+<p class="text-on-primary-container/80 leading-relaxed font-medium">Bite-sized challenges that turn your "Confusion" into "Confidence" in 10 minutes a day.</p>
+<div class="mt-8 flex items-center justify-center w-full">
+<img class="w-32 h-32 rounded-lg object-cover rotate-12 group-hover:rotate-0 transition-transform" data-alt="Miniature 3D yellow rocket ship with cartoon smoke trail on yellow pastel background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT1joIiKjJFDvo50zds0_WPiQcCRGLnSVuF3F9bz7dBlJ5Ar7VeLKH7Qr05XesXyKdpHJgIeAFcHkRqeA9tTWfHPSwp0HB7HeKvbTPUNGGzBFL6UZeXDgijMW5PenvRGq2Uj-vRACXMao3gpN6fCkWh4LQPPUK3GfTiVNbtFnM0-NKBereWeJm3q76U5IsbfvFqzgANlBsgxi8V6S3v3jw0ILSgbQl_0tSezIXmt8d-BmOTvnV7G8AAyOIW9evOlnvHqdQASeHfb4"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Mentorship Pulse Banner -->
+<section class="max-w-[1440px] mx-auto px-6 mb-24">
+<div class="bg-surface-container-low rounded-xl p-12 flex flex-col md:flex-row items-center justify-between gap-12 relative overflow-hidden">
+<div class="relative z-10 max-w-xl">
+<div class="inline-block bg-tertiary-fixed text-on-tertiary-fixed px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6">Active Now</div>
+<h2 class="font-headline text-4xl font-extrabold text-on-surface mb-6">Lemonie AI is thinking...</h2>
+<p class="text-lg text-on-surface-variant mb-8 font-medium">"I noticed you haven't checked your Task list today. Want to clear the fog together?"</p>
+<button class="bg-white text-primary font-bold px-10 py-4 rounded-full shadow-sm hover:shadow-md transition-shadow">Ask Lemonie Anything</button>
+</div>
+<div class="relative w-full md:w-1/3 flex justify-center">
+<div class="absolute inset-0 bg-tertiary-container blur-3xl opacity-30 rounded-full scale-150"></div>
+<img class="w-64 h-64 object-contain relative z-10 drop-shadow-2xl" data-alt="Abstract 3D digital brain structure with warm lighting and glowing node connections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ4J3ElnTphKlSyZCoStofmxqUYlzLUIeyQsasl24B3kvtx_y-pfqZkRZi_I93VnRepJ7fMLZ8eKuxpQzUAqlU29n40Yqlpj2PoFc4ARWh0jXbBLC_DJ0OGYHguGXKehSiTELA9Npn_HErl8JmyqlSSB6n0O9q1RsTYkjD3h9-5K9K-PJGQgJXUfho21uZ-1bDpY3Lbl1lJx6xzx9xeaura4ziQBlgn0G57ZEtVYAd_ZQ7qLAI-gZTZC1tmc8sKvcCO0WkImyMdj8"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="rounded-t-[3rem] w-full mt-12 bg-[#f9f3e1] dark:bg-slate-800 flex flex-col items-center justify-center py-10 px-6 gap-4">
+<div class="text-lg font-black text-[#a43c12] mb-2">Confusion</div>
+<div class="flex gap-8 mb-6">
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="index.html">Privacy</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="index.html">Terms</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="index.html">Support</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#1e1c11] dark:text-slate-400 opacity-60 hover:text-[#a43c12] hover:underline transition-colors" href="index.html">Contact</a>
+</div>
+<div class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#a43c12] dark:text-[#ffb59c] opacity-80">
+            © 2024 Confusion AI
+        </div>
+<div class="mt-4 flex gap-4">
+<span class="material-symbols-outlined text-[#a43c12] opacity-40 cursor-pointer hover:opacity-100 transition-opacity">public</span>
+<span class="material-symbols-outlined text-[#a43c12] opacity-40 cursor-pointer hover:opacity-100 transition-opacity">thumb_up</span>
+<span class="material-symbols-outlined text-[#a43c12] opacity-40 cursor-pointer hover:opacity-100 transition-opacity">mail</span>
+</div>
+</footer>
+<script src="app.js"></script>
+</body></html>

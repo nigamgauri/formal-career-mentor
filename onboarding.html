@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fff9e8",
+              "tertiary-fixed": "#bdefbe",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#ebdcff",
+              "surface-container-high": "#eee8d5",
+              "secondary-fixed-dim": "#d3bcfc",
+              "on-primary": "#ffffff",
+              "tertiary": "#3c6842",
+              "primary": "#a43c12",
+              "inverse-primary": "#ffb59c",
+              "surface-container": "#f4eedb",
+              "surface-container-low": "#f9f3e1",
+              "on-primary-container": "#822800",
+              "background": "#fff9e8",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#503d73",
+              "surface-tint": "#a43c12",
+              "outline-variant": "#d4c5a1",
+              "primary-fixed": "#ffdbcf",
+              "primary-container": "#ffdbcf",
+              "surface-variant": "#e8e2d0",
+              "on-surface-variant": "#50462a",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed-variant": "#503d73",
+              "on-primary-fixed-variant": "#822800",
+              "on-tertiary-fixed": "#002109",
+              "tertiary-container": "#bdefbe",
+              "on-surface": "#1e1c11",
+              "on-tertiary-container": "#24502c",
+              "on-secondary-fixed": "#230f45",
+              "surface-dim": "#dfdac8",
+              "on-error-container": "#93000a",
+              "secondary": "#68548d",
+              "outline": "#827656",
+              "inverse-on-surface": "#f6f1de",
+              "primary-fixed-dim": "#ffb59c",
+              "surface": "#fff9e8",
+              "on-primary-fixed": "#380c00",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#ebdcff",
+              "on-tertiary-fixed-variant": "#24502c",
+              "on-background": "#1e1c11",
+              "surface-container-highest": "#e8e2d0",
+              "tertiary-fixed-dim": "#a2d3a4",
+              "inverse-surface": "#333124"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .bouncy-hover:hover {
+        transform: scale(1.05) rotate(1deg);
+      }
+      .pulse-soft {
+        box-shadow: 0 0 0 0 rgba(189, 239, 190, 0.7);
+        animation: pulse 2s infinite cubic-bezier(0.66, 0, 0, 1);
+      }
+      @keyframes pulse {
+        to { box-shadow: 0 0 0 20px rgba(189, 239, 190, 0); }
+      }
+      .dotted-path {
+        background-image: radial-gradient(#d4c5a1 2px, transparent 2px);
+        background-size: 24px 24px;
+      }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface min-h-screen flex flex-col overflow-x-hidden">
+<!-- Top Navigation (Suppressing full TopNavBar as per task instructions for focused journey) -->
+<header class="w-full py-8 px-8 md:px-16 flex justify-between items-center relative z-10">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center pulse-soft">
+<span class="material-symbols-outlined text-surface-bright" style="font-variation-settings: 'FILL' 1;">face_5</span>
+</div>
+<span class="font-headline text-2xl font-black tracking-tight text-primary">Confusion</span>
+</div>
+<button class="font-label text-sm font-bold uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">
+            Exit Onboarding
+        </button>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center px-6 py-12 relative">
+<!-- Playful Background Elements -->
+<div class="absolute top-20 left-10 w-32 h-32 bg-secondary-container rounded-full blur-3xl opacity-40"></div>
+<div class="absolute bottom-20 right-10 w-48 h-48 bg-primary-container rounded-full blur-3xl opacity-30"></div>
+<!-- Progress Path -->
+<div class="w-full max-w-2xl mb-12 flex items-center justify-between px-4 relative">
+<div class="absolute inset-x-0 top-1/2 h-1 border-t-2 border-dashed border-outline-variant -z-10 -translate-y-1/2"></div>
+<!-- Step 1 (Active) -->
+<div class="relative flex flex-col items-center">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="absolute -bottom-8 font-label text-[10px] font-extrabold uppercase text-primary">Start</span>
+</div>
+<!-- Step 2 (Current) -->
+<div class="relative flex flex-col items-center">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest border-4 border-primary text-primary flex items-center justify-center shadow-xl scale-110">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+<span class="absolute -bottom-8 font-label text-[10px] font-extrabold uppercase text-primary">Aspiration</span>
+</div>
+<!-- Step 3 (Pending) -->
+<div class="relative flex flex-col items-center">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</div>
+<span class="absolute -bottom-8 font-label text-[10px] font-extrabold uppercase text-on-surface-variant opacity-40">Vibe</span>
+</div>
+<!-- Step 4 (Pending) -->
+<div class="relative flex flex-col items-center">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+</div>
+<span class="absolute -bottom-8 font-label text-[10px] font-extrabold uppercase text-on-surface-variant opacity-40">Ready</span>
+</div>
+</div>
+<!-- Interactive Question Card -->
+<div class="w-full max-w-4xl grid md:grid-cols-2 gap-10 items-center bg-surface-container-low rounded-xl p-8 md:p-12 shadow-[40px_0_40px_rgba(30,28,17,0.06)] relative overflow-visible">
+<!-- Illustration Column -->
+<div class="relative order-2 md:order-1 flex justify-center items-center">
+<img alt="Lemonie Mascot as Astronaut" class="w-full max-w-[320px] transition-transform" data-alt="a 3d cute yellow lemon character wearing a tiny silver spacesuit pointing to a floating glowing golden star in a dreamy pastel sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJGrTOjfm3PabHqJCI9My5Feaa-1dkQYG0ZMT8VGp7VN4myGf0B8io98TxI2WkdI4hW-b7d7kOFCYZB46quVnrpNiE2LjCHqMv2ruJBB96PSaNtLgFtVfshIVElUFoYPVcNZqWIQX6gXWIideWBrlU1-pUWarhqUyzTlWkN9yfcjF07WszVvc6Qc63ubKfbpdtoGotygiyD_JVwSExrxUQk10xLZKvFn_XjvSvZi-gu7Dpoe9bR7wLW1kKlh1IG8CFKJmkiudO-aE"/>
+<!-- Floating Decorative Element -->
+<div class="absolute -top-6 -right-6 w-20 h-20 bg-surface-container-lowest/80 backdrop-blur-md rounded-lg shadow-xl flex items-center justify-center rotate-12">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<!-- Content Column -->
+<div class="flex flex-col gap-8 order-1 md:order-2">
+<div class="space-y-4">
+<h1 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface leading-tight tracking-tight">
+                        What do you want to become? 🚀
+                    </h1>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed">
+                        Every great career starts with a wild dream. Don't worry about the "how" yet—Lemonie is here to handle the confusion!
+                    </p>
+</div>
+<!-- Input / Options -->
+<div class="space-y-4">
+<div class="relative">
+<input class="w-full py-6 px-8 rounded-xl bg-surface-container-highest border-none focus:ring-4 focus:ring-primary/10 focus:bg-surface-container-lowest text-xl font-medium transition-all outline-none placeholder:text-on-surface-variant/40" placeholder="e.g. Creative Director, Space Architect..." type="text"/>
+<div class="absolute right-4 top-1/2 -translate-y-1/2">
+<span class="material-symbols-outlined text-primary-fixed-dim text-3xl">edit_note</span>
+</div>
+</div>
+<!-- Suggestions Chip Group -->
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-3 rounded-full bg-secondary-container text-on-secondary-container font-label text-xs font-bold uppercase tracking-wider bouncy-hover">
+                            Product Designer
+                        </button>
+<button class="px-6 py-3 rounded-full bg-surface-container border border-outline-variant/20 text-on-surface-variant font-label text-xs font-bold uppercase tracking-wider bouncy-hover">
+                            Data Storyteller
+                        </button>
+<button class="px-6 py-3 rounded-full bg-surface-container border border-outline-variant/20 text-on-surface-variant font-label text-xs font-bold uppercase tracking-wider bouncy-hover">
+                            AI Ethicist
+                        </button>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-6 pt-4">
+<button class="flex-grow py-5 px-10 rounded-full bg-gradient-to-br from-primary to-primary-fixed-dim text-on-primary font-headline text-lg font-bold shadow-xl shadow-primary/20 bouncy-hover flex justify-center items-center gap-3 transition-all active:scale-95">
+                        Continue
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Subtext Quote -->
+<div class="mt-12 text-center max-w-md">
+<p class="font-body italic text-on-surface-variant opacity-60">
+                "The path forward is rarely straight, but it's always colorful." — Lemonie 💖
+            </p>
+</div>
+</main>
+<!-- Simple Footer for Onboarding -->
+<footer class="w-full py-10 flex flex-col items-center justify-center gap-2">
+<div class="flex gap-8 mb-4">
+<span class="font-label text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant opacity-40">Privacy First</span>
+<span class="font-label text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant opacity-40">AI-Powered</span>
+<span class="font-label text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant opacity-40">Human-Centric</span>
+</div>
+<p class="font-label text-xs text-on-surface-variant/50">© 2024 Confusion AI • Career Mentorship Reimagined</p>
+</footer>
+<script src="app.js"></script>
+</body></html>
